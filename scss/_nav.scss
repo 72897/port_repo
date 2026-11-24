@@ -1,5 +1,6 @@
+@use "variables" as *;
+
 #sideNav {
-  .navbar-brand {}
   .navbar-nav .nav-item .nav-link {
     font-weight: 600;
     text-transform: uppercase;
@@ -24,9 +25,10 @@
       margin: auto auto 0;
       padding: 0.5rem;
       .img-profile {
-        max-width: 10rem;
-        max-height: 10rem;
-        border: 0.5rem solid fade-out($white, 0.8);
+        width: 10rem;
+        height: 10rem;
+        object-fit: cover;
+        border: 0.5rem solid rgba($white, 0.2);
       }
     }
     .navbar-collapse {

@@ -1,3 +1,6 @@
+@use "variables" as *;
+@use "mixins" as *;
+
 // Global styling for this template
 
 body {
@@ -59,4 +62,9 @@ h2 {
       color: $primary;
     }
   }
+}
+
+.navbar > .navbar-brand,
+.navbar > .navbar-toggler {
+  margin-inline: 1rem;
 }

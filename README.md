@@ -1,37 +1,42 @@
-This HTML document represents a personal portfolio for Kunal Singh, a passionate B.Tech fresher with expertise in both front-end (HTML, CSS, JavaScript) and back-end technologies (Node.js, Mongoose, React.js). Let's break down the key sections of the portfolio:
+# Resume website
 
-Header Section:
+My earlier one-page resume website: projects, education, skills and interests. My current site is [kunaltechie.me](https://www.kunaltechie.me).
 
-Includes metadata, links to external stylesheets (Bootstrap, font-awesome, devicons).
-Defines the favicon and sets the title of the webpage to "Kunal Singh - Portfolio."
-Navigation Bar:
+## The problem it solves
 
-A fixed-top navigation bar with links to different sections of the portfolio (About, Projects, Education, Skills, Interests).
-About Section:
+A PDF resume cannot show working projects, and it is hard to read on a phone.
 
-Provides personal information about Kunal Singh.
-Includes a brief introduction, contact details, and social media links (LinkedIn, GitHub).
-Displays a profile picture.
-Projects Section:
+**What users run into**
 
-Showcases various projects with detailed information.
-Each project includes a title, a link to the GitHub repository, a description, and the duration of the project.
-Projects listed include a Portfolio, WeatherApp, Task Manager App, Restaurant Website, and an Industrial Website.
-Education Section:
+- Links to projects are missing or cannot be clicked
+- A PDF has to be downloaded and zoomed
+- The version somebody saved is soon out of date
 
-Details Kunal's educational background.
-Lists the name of the university, degree pursued (B.Tech in Computer Science and Engineering), and the timeline of attendance.
-Skills Section:
+## Features
 
-Highlights programming languages and tools using icons.
-Includes hard skills related to web development (front-end and back-end) and responsive web design.
-Mentions soft skills such as observation, decision-making, communication, and multitasking.
-Interests Section:
+- One page with a menu that follows the section on screen
+- Links to each project
+- Layout for phones and computers
+- No jQuery and no Gulp any more: Bootstrap 5 and three small scripts
 
-Provides insights into Kunal's interests and work habits.
-Describes a passion for completing tasks efficiently and an ability to prioritize based on deadlines.
-Mentions interest in exploring new technologies, watching sci-fi and fantasy movies, and following advancements in front-end web development.
-Scripts Section:
+## Built with
 
-Includes links to jQuery, Bootstrap, and custom JavaScript files to enhance website functionality.
-Overall, this portfolio serves as a comprehensive showcase of Kunal Singh's skills, projects, education, and interests, providing a well-organized and visually appealing representation of his professional profile. The design incorporates Bootstrap for responsiveness and styling, along with various icons for a visually enriched experience.
+- HTML and SCSS
+- Bootstrap 5, Font Awesome and Devicons
+- Based on the Start Bootstrap Resume theme
+
+## How to run it
+
+1. On this page, click the green **Code** button, then **Download ZIP**. Extract the ZIP file.
+
+2. Open the extracted folder and double-click `index.html`. It opens in your browser. Nothing has to be installed.
+
+| Command | What it does |
+| --- | --- |
+| `npm start` | Serves the page |
+| `npm run watch` | Rebuilds the CSS while you edit |
+| `npm run build` | Copies the libraries and builds CSS and JavaScript |
+
+## Author
+
+Kunal Singh, [github.com/72897](https://github.com/72897)
